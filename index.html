@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>TODO List</title>
+</head>
+<body>
+
+<h1>Bem-vindo ao TODO List</h1>
+
+<ul>
+    <li><a href="tasks">Listar todas as tarefas</a></li>
+    <li>
+        <form action="tasks" method="GET">
+            <label for="id">Listar tarefa por Id:</label>
+            <input type="number" id="id" name="id" required>
+            <button type="submit">Listar tarefa</button>
+        </form>
+    </li>
+
+    <li>
+        <form action="addTask" method="POST">
+            <label for="version">Adicionar nova tarefa (versão):</label>
+            <input type="text" id="version" name="version" required>
+            <button type="submit">Adicionar</button>
+        </form>
+    </li>
+
+        <form action="updateTask" method="POST" style="display:inline;">
+            <label for="id">Editar tarefa por Id:</label>
+            <input type="number" id="id" name="id" required>
+            <button type="submit">Editar</button>
+        </form>
+    </li>
+
+    <li>
+        <form action="deleteTask" method="POST">
+            <label for="id">Apagar tarefa por Id:</label>
+            <input type="number" id="id" name="id" required>
+            <button type="submit">Excluir</button>
+        </form>
+    </li>
+
+</ul>
+
+</body>
+</html>
+

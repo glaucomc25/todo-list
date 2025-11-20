@@ -1,0 +1,9 @@
+# Compilados Java
+*.class
+*.jar
+*.war
+
+
+# Logs
+*.log
+
